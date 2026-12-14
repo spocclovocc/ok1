@@ -1,0 +1,18 @@
+{
+  "nursing_suck": {
+    "subtitle": "subtitles.wetnurses.nursing_suck",
+    "sounds": ["minecraft:mob/honey/drink", "minecraft:mob/honey/eat"]
+  },
+  "letdown_spray": {
+    "subtitle": "subtitles.wetnurses.letdown",
+    "sounds": ["minecraft:mob/honey/drink"]
+  },
+  "satisfied_sigh": {
+    "subtitle": "subtitles.wetnurses.sigh",
+    "sounds": ["minecraft:entity/player/breath"]
+  },
+  "self_milk": {
+    "subtitle": "subtitles.wetnurses.self_milk",
+    "sounds": ["minecraft:mob/honey/drink", "minecraft:mob/honey/eat"]
+  }
+}
